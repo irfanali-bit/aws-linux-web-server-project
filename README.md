@@ -63,3 +63,17 @@ Successfully hosted a website on an AWS Ubuntu EC2 instance and practised basic 
 Learning Outcome
 
 Improved my practical understanding of AWS EC2, Linux administration, networking, Nginx and basic server security.
+
+
+
+
+## Project Screenshots
+
+### Nginx Service Status
+![Nginx Status](screenshots/nginx-status.png)
+
+### Website HTTP Response
+![HTTP 200 OK](screenshots/curl-200.png)
+
+### Server Disk Usage
+![Disk Usage](screenshots/df-h.png)
